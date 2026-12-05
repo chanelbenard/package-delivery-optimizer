@@ -1,0 +1,22 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local configuration
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
